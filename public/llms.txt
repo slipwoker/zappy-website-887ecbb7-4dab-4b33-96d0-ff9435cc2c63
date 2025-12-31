@@ -1,0 +1,57 @@
+# טובים השניים — Generative Engine Optimization Map
+
+> A התפתחות אישית וזוגית business.
+
+---
+
+## Pages
+
+### דף הבית
+https://-887ecbb7.zappy5.app
+גלו כלים מעשיים לחיזוק הזוגיות והתפתחות אישית. הצטרפו לקהילה של זוגות שמשפרים את התקשורת והאינטימיות.
+
+### המאמרים שלנו
+https://-887ecbb7.zappy5.app/services
+קראו מאמרים מקצועיים על טיפול זוגי לשיפור התקשורת, התפתחות אישית וזוגית וטיפים לחיזוק הזוגיות. תוכן איכותי מבית טובים השניים.
+
+### אודות
+https://-887ecbb7.zappy5.app/about
+למדו על הסיפור מאחורי טובים השניים, המשימה שלנו לחזק זוגיות והערכים שמנחים אותנו. התפתחות אישית וזוגית לכל זוג.
+
+### הצטרפו לקהילה
+https://-887ecbb7.zappy5.app/contact
+הצטרפו לקהילת טובים השניים וקבלו טיפים שבועיים, גישה למאמרים מקצועיים ותמיכה לחיזוק הזוגיות. התפתחות אישית וזוגית מתחילה כאן.
+
+## Legal & Policy
+
+### Privacy Policy
+https://-887ecbb7.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://-887ecbb7.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://-887ecbb7.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About טובים השניים
+טובים השניים is a business in the התפתחות אישית וזוגית industry.
+
+## Target Audience
+זוגות המחפשים התפתחות אישית וזוגית
+
+## Industry
+התפתחות אישית וזוגית
+
+---
+
+# Additional Resources
+
+- **Sitemap**: https://-887ecbb7.zappy5.app/sitemap.xml
+- **Robots.txt**: https://-887ecbb7.zappy5.app/robots.txt
